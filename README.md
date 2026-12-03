@@ -20,6 +20,13 @@ Version 2.0 contains **35 core concepts** with approved definitions, preferred s
 - Load `skos/pgo-skos.ttl` into your terminology tool. The vocabulary is flat: every concept points to one technical top concept (`PGO-00000000`, label PGO-ROOT).
 - Concept identifiers have the form `PGO-00000001`. The identifiers of concepts that were already in version 1.0 (`PGO-00000001` to `PGO-00000017`) have not changed.
 
+## Accessing human-redable web pages
+- Please use: [https://pistoia-alliance-inc.github.io/Pistoia-Alliance-PGO/](https://pistoia-alliance-inc.github.io/Pistoia-Alliance-PGO/)
+- The pages are automatically generated from [PGO public repository](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/) 
+
+## Project web page
+- Additional documents from the project are accessible via the [Pharma General Ontology](https://www.pistoiaalliance.org/project/pharma-general-ontology/) project webpage. A log in to access documents reserved to Pistoia Alliance member companies is required.  
+
 ## License
 
 Creative Commons Attribution 4.0 International (CC BY 4.0), except where a concept states another license. For example, the definition of Molecular_Target is adopted from the Drug Target Ontology and stays under CC BY-SA 4.0. Check the license on each concept.
