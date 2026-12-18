@@ -6,7 +6,7 @@ License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except where
 
 <!-- TOC start  -->
 
-- [Version 2.0](#version-20-november-2026)
+- [Version 2.0.1](#version-201-december-2026)
 - [Objective](#objective)
 - [Rationale](#rationale)
 - [Project webpage](#project-webpage)
@@ -20,15 +20,15 @@ License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except where
 
 <!-- TOC end -->
 
-## Version 2.0 (November 2026)
+## Version 2.0.1 (December 2026)
 
-PGO version 2.0 contains **35 core concepts** with approved definitions, preferred sources, examples, synonyms, and mappings to external terminologies. Read the [release notes](./RELEASE-NOTES.md) and the [repository guide](./README.md) first.
+PGO version 2.0.1 contains **36 core concepts** with approved definitions, preferred sources, examples, synonyms, and mappings to external terminologies. Read the [release notes](./RELEASE-NOTES.md) and the [repository guide](./README.md) first.
 
 | What you need | Where to find it |
 | --- | --- |
 | One page per concept | [concepts folder](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/tree/main/concepts) |
 | The vocabulary for your terminology tool (Turtle, RDF/XML, JSON-LD) | [skos folder](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/tree/main/skos) |
-| The concept table as CSV or Excel | [CSV](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/main/tables/PGO_V2.0_concepts_2026-11-24.csv), [Excel](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/main/tables/PGO_V2.0_concepts_2026-11-24.xlsx) |
+| The concept table as CSV or Excel | [CSV](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/main/tables/PGO_V2.0_concepts_2026-12-18.csv), [Excel](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/main/tables/PGO_V2.0_concepts_2026-12-18.xlsx) |
 | How the concepts were developed in Phase 2 | [Simplified flow](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/main/process/PGO-process-phase-2.md), [detailed flow](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/main/process/PGO-process-phase-2-detailed.md) |
 | The experts who contributed | [List of experts, version 2.0](https://github.com/Pistoia-Alliance-Inc/Pistoia-Alliance-PGO/blob/main/experts/list-of-experts-PGO-V2.0.0.md) |
 
@@ -95,7 +95,7 @@ Version 1.0 stays in this repository, at the same locations as before, so existi
 *Phase 2*
 - 2025: application and "field testing"
 - 2025: complement core-concept vocabulary
-- 2026: version 2.0 of the core-concept vocabulary, with 35 concepts
+- 2026: version 2.0 of the core-concept vocabulary, with 35 concepts; version 2.0.1 adds a 36th
 - 2026: machine-readable version of the PGO terminology (SKOS), released with version 2.0
 
 *Phase 3 (planned)*

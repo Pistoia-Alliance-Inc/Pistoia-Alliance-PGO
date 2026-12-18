@@ -1,3 +1,21 @@
+# PGO version 2.0.1, release notes
+
+Release date: December 2026. Build date: 2026-12-18. Patch release of version 2.0 (Steering Group decision on granular patch releases, December 3, 2026).
+
+## What is new
+
+1. **New concept `PGO-00000034`, digital therapeutic product.** Approved by the Steering Group in September 2026. Its definition comes from ISO/TR 11147:2023, clause 3.5. The definition of Digital_Therapeutic_Product (`PGO-00000034`) is reproduced from ISO/TR 11147:2023 with permission: "©ISO. This material is reproduced from ISO/TR 11147:2023 with permission of the American National Standards Institute (ANSI) on behalf of the International Organization for Standardization. All rights reserved." This concept is a license exception: the definition is not under CC BY 4.0. Version 2.0.1 contains **36 core concepts**.
+2. **Top concept relabelled.** `PGO-00000000` is now labelled "PGO concept" (was "PGO-ROOT"), in the lower-case style of the other labels. Its identifier and IRI are unchanged.
+3. **Prefix in the SKOS files.** The Turtle, RDF/XML and JSON-LD files now use the prefix `pgo:` for the PGO namespace (was `ns1:`). The data is the same.
+4. **Spelling.** The license statements in the SKOS files use "license" (North American English).
+5. **Version address.** `https://spec.pistoiaalliance.org/PGO/ontology/releases/2026-12-18/pgo-skos`. The concept tables are `PGO_V2.0_concepts_2026-12-18.csv` and `.xlsx`.
+
+## What did not change
+
+- The identifiers, labels, definitions, sources and mappings of the 35 concepts of version 2.0.
+
+---
+
 # PGO version 2.0, release notes
 
 Release date: November 25, 2026
@@ -17,7 +35,7 @@ Release date: November 25, 2026
 
 ## Not included
 
-- `PGO-00000034` (Digital_Therapeutic_Product) is approved but not published yet. Its definition comes from ISO/TR 11147:2023 and the publisher has not yet confirmed permission to reuse it.
+- `PGO-00000034` (Digital_Therapeutic_Product) was approved but not published in version 2.0, pending permission to reuse its ISO definition. It is published in version 2.0.1.
 - Relations and axioms between concepts. They are planned for Phase 3.
 
 ## License notes

@@ -26,8 +26,8 @@ This page is generated automatically at every publish. New pages added to the re
 - [pgo-skos.ttl (Turtle)]({{ '/skos/pgo-skos.ttl' | relative_url }})
 - [pgo-skos.rdf (RDF/XML)]({{ '/skos/pgo-skos.rdf' | relative_url }})
 - [pgo-skos.jsonld (JSON-LD)]({{ '/skos/pgo-skos.jsonld' | relative_url }})
-- [Concept table (CSV)]({{ '/tables/PGO_V2.0_concepts_2026-11-24.csv' | relative_url }})
-- [Concept table (Excel)]({{ '/tables/PGO_V2.0_concepts_2026-11-24.xlsx' | relative_url }})
+- [Concept table (CSV)]({{ '/tables/PGO_V2.0_concepts_2026-12-18.csv' | relative_url }})
+- [Concept table (Excel)]({{ '/tables/PGO_V2.0_concepts_2026-12-18.xlsx' | relative_url }})
 
 ## PGO V2.0 process (Phase 2)
 

@@ -1,9 +1,9 @@
 
-# Pharma General Ontology (PGO), version 2.0
+# Pharma General Ontology (PGO), version 2.0.1
 
 The Pharma General Ontology (PGO) is a shared reference vocabulary for the pharmaceutical industry. It does not tell you which terminology to use. It helps you declare clearly which controlled terminologies you use, and why, so that organizations can exchange and combine data. PGO is developed by experts in the Pistoia Alliance PGO project.
 
-Version 2.0 contains **35 core concepts** with approved definitions, preferred sources, examples, synonyms, and mappings to external terminologies.
+Version 2.0.1 contains **36 core concepts** with approved definitions, preferred sources, examples, synonyms, and mappings to external terminologies.
 
 ## What is in this repository
 
@@ -11,18 +11,18 @@ Version 2.0 contains **35 core concepts** with approved definitions, preferred s
 | --- | --- |
 | `concepts/` | One Markdown page per concept, for example `PGO-00000001.md` |
 | `skos/` | The whole vocabulary as a Simple Knowledge Organization System (SKOS) controlled vocabulary: `pgo-skos.ttl` (Turtle), `pgo-skos.rdf` (RDF/XML), `pgo-skos.jsonld` (JSON-LD), and `pgo-concepts.csv` (one row per concept) |
-| `tables/` | The concept table, one row per concept, as `PGO_V2.0_concepts_2026-11-24.csv` (comma-separated values) and `PGO_V2.0_concepts_2026-11-24.xlsx` (Excel) |
+| `tables/` | The concept table, one row per concept, as `PGO_V2.0_concepts_2026-12-18.csv` (comma-separated values) and `PGO_V2.0_concepts_2026-12-18.xlsx` (Excel) |
 | `experts/` | The list of experts who contributed to PGO |
 
 ## Using the vocabulary
 
 - Browse the concept pages in `concepts/`.
-- Load `skos/pgo-skos.ttl` into your terminology tool. The vocabulary is flat: every concept points to one technical top concept (`PGO-00000000`, label PGO-ROOT).
+- Load `skos/pgo-skos.ttl` into your terminology tool. The vocabulary is flat: every concept points to one technical top concept (`PGO-00000000`, label "PGO concept").
 - Concept identifiers have the form `PGO-00000001`. The identifiers of concepts that were already in version 1.0 (`PGO-00000001` to `PGO-00000017`) have not changed.
 
 ## License
 
-Creative Commons Attribution 4.0 International (CC BY 4.0), except where a concept states another license. For example, the definition of Molecular_Target is adopted from the Drug Target Ontology and stays under CC BY-SA 4.0. Check the license on each concept.
+Creative Commons Attribution 4.0 International (CC BY 4.0), except where a concept states another license. For example, the definition of Molecular_Target is adopted from the Drug Target Ontology and stays under CC BY-SA 4.0. The definition of Digital_Therapeutic_Product (`PGO-00000034`) is reproduced from ISO/TR 11147:2023 with permission: "©ISO. This material is reproduced from ISO/TR 11147:2023 with permission of the American National Standards Institute (ANSI) on behalf of the International Organization for Standardization. All rights reserved." Check the license on each concept.
 
 ## Earlier versions
 
